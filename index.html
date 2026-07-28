@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>MeuTermo - Contrato Simples para Autônomos</title>
+        <link rel="stylesheet" href="style.css">
+        </head>
+        <body>
+          <div class="container">
+              <h1>📄 MeuTermo</h1>
+                  <p>Preencha os campos e gere seu contrato em PDF em 1 minuto.</p>
+
+                          <form id="contratoForm">
+                                <label>Nome do contratante (você):</label>
+                                      <input type="text" id="nomeContratante" required>
+
+                                                  <label>Nome do contratado (cliente):</label>
+                                                        <input type="text" id="nomeContratado" required>
+
+                                                                    <label>Serviço a ser prestado:</label>
+                                                                          <input type="text" id="servico" placeholder="Ex: Ensaio fotográfico" required>
+
+                                                                                      <label>Valor (R$):</label>
+                                                                                            <input type="number" id="valor" required>
+
+                                                                                                        <label>Prazo de entrega:</label>
+                                                                                                              <input type="date" id="prazo" required>
+
+                                                                                                                          <label>Condições de pagamento:</label>
+                                                                                                                                <textarea id="condicoes" rows="2">50% na assinatura, 50% na entrega.</textarea>
+
+                                                                                                                                            <button type="button" id="gerarBtn">Gerar Contrato (PDF)</button>
+                                                                                                                                                </form>
+
+                                                                                                                                                        <div id="mensagem"></div>
+                                                                                                                                                          </div>
+
+                                                                                                                                                              <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js"></script>
+                                                                                                                                                                <script src="script.js"></script>
+                                                                                                                                                                </body>
+                                                                                                                                                                </html>
